@@ -4,4 +4,6 @@ This module adds a dice tray below the chat message area and turns the d20 icon 
 
 https://foundryvtt.com/packages/dice-calculator
 
-This is a necessary little module to help folks roll random dice as called for by the GM. 
+<img width="433" alt="image" src="https://user-images.githubusercontent.com/76136571/164949169-57761049-961a-44b4-96a2-897386ebbbea.png">
+
+This is a necessary little module to help folks roll random dice as called for by the GM. No changes to the default settings were made. 
