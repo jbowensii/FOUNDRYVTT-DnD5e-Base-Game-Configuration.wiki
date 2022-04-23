@@ -1,4 +1,4 @@
-#About-time
+# About time
 
 A module to support a game time clock in Foundry VTT. Arbitrary calendars are supported; Gregorian and Greyhawk are supplied but it is easy to add your own. 
 
