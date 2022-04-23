@@ -2,11 +2,11 @@
 
 DAE adds some features to core Active Effects.
 
-Transfer effects (item linked) are now enabled/disabled by dnd5e without support from DAE
-The ability to reference actor data in effect value definitions. i.e. @abilities.dex.mod
-An extended set of custom fields, like all of the traits
-The ability to update derived fields
-A slightly extended active effect editor that provides a list of valid fields, a drop-down list of options, and drop-down lists for restricted fields
+- Transfer effects (item linked) are now enabled/disabled by dnd5e without support from DAE
+- The ability to reference actor data in effect value definitions. i.e. @abilities.dex.mod
+- An extended set of custom fields, like all of the traits
+- The ability to update derived fields
+- A slightly extended active effect editor that provides a list of valid fields, a drop-down list of options, and drop-down lists for restricted fields
 
 https://foundryvtt.com/packages/dae
 
