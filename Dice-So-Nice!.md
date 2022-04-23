@@ -8,6 +8,6 @@ This module is EXTREMELY configurable to produce endless varieties of dice.
 
 It also has many add-on modules: 
 
-Entice with Dice so Nice     https://foundryvtt.com/packages/entice-with-dice-so-nice
-Lordu's Custom Dice for Dice so Nice     https://foundryvtt.com/packages/lordudice
-Nice More Dice     https://foundryvtt.com/packages/nice-more-dice
+- Entice with Dice so Nice     https://foundryvtt.com/packages/entice-with-dice-so-nice
+- Lordu's Custom Dice for Dice so Nice     https://foundryvtt.com/packages/lordudice
+- Nice More Dice     https://foundryvtt.com/packages/nice-more-dice
